@@ -1,6 +1,5 @@
 ## Config
-`
-# Cardinal
+`# Cardinal
 # Author: DexterSK
 # Copyright DexterSK 2022-2023. All rights reserved.
 #
@@ -1151,8 +1150,7 @@ Messages:
   ReloadSuccess: "§b➥ §7Plugin has been reloaded."
   ReloadError: "§c➥ §7Unknown error occured."
   CantFindPlayer: "§c➥ §7Player %player% is not online."
-  CmdOnlyPlayers: "§c➥ §7This command can't be run from console."
-`
+  CmdOnlyPlayers: "§c➥ §7This command can't be run from console."`
 
 ## Announcements
 `Announcement:
