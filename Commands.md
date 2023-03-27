@@ -8,7 +8,7 @@
 **/cardinal donate <player> <package>** - Broadcasts donation on server & discord
 
 ## ExpBottle
-**/bottle <XP> **- Saves specified amount of XP into a Bottle / can be claimed by right-click with item
+**/bottle <XP>** - Saves specified amount of XP into a Bottle / can be claimed by right-click with item
 
 ## CustomJoinMessages
 **/jmsg <message>** - Changes player join message (must contains %name% placeholder)
